@@ -3,7 +3,7 @@
   "short_name": "Njabulo",
   "description": "Business Systems Analyst in Cape Town, South Africa.",
   "lang": "en-ZA",
-  "start_url": "index.html",
+  "start_url": "/",
   "display": "browser",
   "background_color": "#f6f2ea",
   "theme_color": "#f6f2ea",
